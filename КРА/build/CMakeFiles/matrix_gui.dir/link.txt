@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch x86_64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/matrix_gui.dir/src/gui_main.cpp.o -o matrix_gui  libmatrix_core.a /usr/local/lib/libfltk.dylib

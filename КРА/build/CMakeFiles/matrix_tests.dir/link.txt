@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch x86_64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/matrix_tests.dir/tests/test_main.cpp.o -o matrix_tests  libmatrix_core.a

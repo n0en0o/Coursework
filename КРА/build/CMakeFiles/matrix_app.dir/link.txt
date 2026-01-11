@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch x86_64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/matrix_app.dir/src/main.cpp.o -o matrix_app  libmatrix_core.a

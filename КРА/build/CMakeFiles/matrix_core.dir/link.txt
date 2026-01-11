@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmatrix_core.a CMakeFiles/matrix_core.dir/src/matrix.cpp.o CMakeFiles/matrix_core.dir/src/storage.cpp.o CMakeFiles/matrix_core.dir/src/polynomial.cpp.o CMakeFiles/matrix_core.dir/src/scheduler.cpp.o CMakeFiles/matrix_core.dir/src/logger.cpp.o
+/usr/bin/ranlib libmatrix_core.a

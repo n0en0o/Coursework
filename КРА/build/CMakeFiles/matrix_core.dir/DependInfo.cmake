@@ -1,0 +1,27 @@
+
+# Consider dependencies only in project.
+set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)
+
+# The set of languages for which implicit dependencies are needed:
+set(CMAKE_DEPENDS_LANGUAGES
+  )
+
+# The set of dependency files which are needed:
+set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/Users/ulyana/Desktop/КРА/src/logger.cpp" "CMakeFiles/matrix_core.dir/src/logger.cpp.o" "gcc" "CMakeFiles/matrix_core.dir/src/logger.cpp.o.d"
+  "/Users/ulyana/Desktop/КРА/src/matrix.cpp" "CMakeFiles/matrix_core.dir/src/matrix.cpp.o" "gcc" "CMakeFiles/matrix_core.dir/src/matrix.cpp.o.d"
+  "/Users/ulyana/Desktop/КРА/src/polynomial.cpp" "CMakeFiles/matrix_core.dir/src/polynomial.cpp.o" "gcc" "CMakeFiles/matrix_core.dir/src/polynomial.cpp.o.d"
+  "/Users/ulyana/Desktop/КРА/src/scheduler.cpp" "CMakeFiles/matrix_core.dir/src/scheduler.cpp.o" "gcc" "CMakeFiles/matrix_core.dir/src/scheduler.cpp.o.d"
+  "/Users/ulyana/Desktop/КРА/src/storage.cpp" "CMakeFiles/matrix_core.dir/src/storage.cpp.o" "gcc" "CMakeFiles/matrix_core.dir/src/storage.cpp.o.d"
+  )
+
+# Targets to which this target links which contain Fortran sources.
+set(CMAKE_Fortran_TARGET_LINKED_INFO_FILES
+  )
+
+# Targets to which this target links which contain Fortran sources.
+set(CMAKE_Fortran_TARGET_FORWARD_LINKED_INFO_FILES
+  )
+
+# Fortran module output directory.
+set(CMAKE_Fortran_TARGET_MODULE_DIR "")
