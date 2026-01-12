@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/Users/ulyana/Desktop/КРА/include
+CXX_INCLUDES = -I/Users/ulyana/Desktop/Coursework/КРА/include
 
 CXX_FLAGSx86_64 = -std=c++17 -arch x86_64 -Wall -Wextra -Wpedantic -O2
 

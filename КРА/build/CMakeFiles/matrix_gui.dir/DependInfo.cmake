@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/Users/ulyana/Desktop/КРА/src/gui_main.cpp" "CMakeFiles/matrix_gui.dir/src/gui_main.cpp.o" "gcc" "CMakeFiles/matrix_gui.dir/src/gui_main.cpp.o.d"
+  "/Users/ulyana/Desktop/Coursework/КРА/src/gui_main.cpp" "CMakeFiles/matrix_gui.dir/src/gui_main.cpp.o" "gcc" "CMakeFiles/matrix_gui.dir/src/gui_main.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

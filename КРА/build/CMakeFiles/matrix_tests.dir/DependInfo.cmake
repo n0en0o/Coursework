@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/Users/ulyana/Desktop/КРА/tests/test_main.cpp" "CMakeFiles/matrix_tests.dir/tests/test_main.cpp.o" "gcc" "CMakeFiles/matrix_tests.dir/tests/test_main.cpp.o.d"
+  "/Users/ulyana/Desktop/Coursework/КРА/tests/test_main.cpp" "CMakeFiles/matrix_tests.dir/tests/test_main.cpp.o" "gcc" "CMakeFiles/matrix_tests.dir/tests/test_main.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

@@ -10,12 +10,10 @@ Matrix MatrixStorage::load_from_file(const std::string& name, const std::string&
         throw StorageError("Не удалось открыть файл " + path);
     }
 
-    // Читаем матрицу построчно без заголовка
     std::vector<std::vector<double>> data;
     std::string line;
     
     while (std::getline(in, line)) {
-        // Пропускаем пустые строки
         if (line.empty() || (line.find_first_not_of(" \t\n\r") == std::string::npos)) {
             continue;
         }
@@ -37,7 +35,6 @@ Matrix MatrixStorage::load_from_file(const std::string& name, const std::string&
     const std::size_t rows = data.size();
     const std::size_t cols = data[0].size();
     
-    // Проверяем, что все строки одинаковой длины
     for (std::size_t i = 1; i < rows; ++i) {
         if (data[i].size() != cols) {
             throw StorageError("Несовместимые размеры строк в файле " + path + 

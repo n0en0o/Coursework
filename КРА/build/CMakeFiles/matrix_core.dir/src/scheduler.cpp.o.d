@@ -1,6 +1,6 @@
 CMakeFiles/matrix_core.dir/src/scheduler.cpp.o: \
-  /Users/ulyana/Desktop/КРА/src/scheduler.cpp \
-  /Users/ulyana/Desktop/КРА/include/scheduler.hpp \
+  /Users/ulyana/Desktop/Coursework/КРА/src/scheduler.cpp \
+  /Users/ulyana/Desktop/Coursework/КРА/include/scheduler.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/condition_variable \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__assert \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__assertion_handler \

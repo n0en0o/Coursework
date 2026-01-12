@@ -1,7 +1,5 @@
 #pragma once
-
 #include "matrix.hpp"
-
 #include <cstddef>
 #include <map>
 #include <stdexcept>
@@ -30,10 +28,8 @@ public:
 
     Matrix get(const std::string& name) const;
 
-    // Список доступных матриц.
     std::vector<MatrixInfo> list() const;
 
-    // Регистрация матрицы, полученной в результате вычислений.
     void register_matrix(const std::string& name, const Matrix& m, const std::string& path = {});
 
 private:

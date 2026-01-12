@@ -22,28 +22,23 @@ private:
     
     Fl_Window* window;
     
-    // Элементы для загрузки матрицы
     Fl_Input* load_name;
     Fl_Button* load_browse;
     Fl_Button* load_button;
     
-    // Список матриц
     Fl_Browser* matrix_list;
     Fl_Button* refresh_list;
     
-    // Полином
     Fl_Input* poly_name;
     Fl_Input* poly_degree;
     Fl_Input* poly_coeffs;
     Fl_Button* poly_button;
     Fl_Button* poly_seq_button;
     
-    // Линейная форма
     Fl_Input* linear_names;
     Fl_Input* linear_coeffs;
     Fl_Button* linear_button;
     
-    // Вывод результатов
     Fl_Text_Display* output_display;
     Fl_Text_Buffer* output_buffer;
     
@@ -136,7 +131,6 @@ private:
             oss << "Результат сохранен как '" << result_name << "'";
             gui->add_output(oss.str());
             
-            // Предложить сохранить в файл
             int save = fl_choice("Сохранить результат в файл?", "Нет", "Да", 0);
             if (save == 1) {
                 Fl_Native_File_Chooser chooser(Fl_Native_File_Chooser::BROWSE_SAVE_FILE);
@@ -305,98 +299,101 @@ public:
     MatrixGUI() {
         Logger::instance().set_log_file("matrix_gui.log");
         
-        window = new Fl_Window(800, 600, "Матричная арифметика");
+        window = new Fl_Window(900, 650, "Матричная арифметика");
         window->begin();
         
-        int y = 10;
-        int h = 25;
-        int spacing = 35;
+        int y = 12;
+        int h = 22;
+        int label_width = 170;
+        int input_width = 440;
+        int spacing = 22;
         
-        // Загрузка матрицы
-        Fl_Box* load_label = new Fl_Box(10, y, 200, h, "1. Загрузить матрицу");
+        Fl_Box* load_label = new Fl_Box(30, y, label_width, h, "1. Загрузить матрицу");
         load_label->align(FL_ALIGN_LEFT | FL_ALIGN_INSIDE);
-        y += h;
-        
-        load_name = new Fl_Input(10, y, 500, h, "Путь к файлу:");
-        load_name->labelsize(12);
         y += h + 5;
         
-        load_browse = new Fl_Button(520, y - h - 5, 80, h, "Обзор...");
+        load_name = new Fl_Input(30 + label_width + 10, y, input_width, h, "Путь к файлу:");
+        load_name->labelsize(12);
+        load_name->align(FL_ALIGN_LEFT);
+        y += h + 4;
+        
+        load_browse = new Fl_Button(30 + label_width + 10 + input_width + 10, y - h - 5, 80, h, "Обзор");
         load_browse->callback(load_browse_cb, this);
         
-        load_button = new Fl_Button(610, y - h - 5, 80, h, "Загрузить");
+        load_button = new Fl_Button(30 + label_width + 10 + input_width + 100, y - h - 5, 90, h, "Загрузить");
         load_button->callback(load_button_cb, this);
         y += 5;
         
-        // Список матриц
         y += spacing;
-        Fl_Box* list_label = new Fl_Box(10, y, 200, h, "2. Список матриц");
+        Fl_Box* list_label = new Fl_Box(30, y, label_width, h, "2. Список матриц");
         list_label->align(FL_ALIGN_LEFT | FL_ALIGN_INSIDE);
-        y += h;
+        y += h + 4;
         
-        matrix_list = new Fl_Browser(10, y, 500, 80);
+        matrix_list = new Fl_Browser(30 + label_width + 10, y, input_width + 100, 70);
         matrix_list->type(FL_MULTI_BROWSER);
-        refresh_list = new Fl_Button(520, y, 80, h, "Обновить");
+        refresh_list = new Fl_Button(30 + label_width + 10 + input_width + 100 + 10, y, 90, h, "Обновить");
         refresh_list->callback(refresh_list_cb, this);
-        y += 90;
+        y += 80;
         
-        // Полином
         y += spacing;
-        Fl_Box* poly_label = new Fl_Box(10, y, 300, h, "3. Вычислить полином P(A)");
+        Fl_Box* poly_label = new Fl_Box(30, y, label_width, h, "3. Вычислить полином P(A)");
         poly_label->align(FL_ALIGN_LEFT | FL_ALIGN_INSIDE);
-        y += h;
+        y += h + 4;
         
-        poly_name = new Fl_Input(10, y, 150, h, "Матрица A:");
+        poly_name = new Fl_Input(30 + label_width + 10, y, 200, h, "Матрица A:");
         poly_name->labelsize(12);
-        y += h + 5;
+        poly_name->align(FL_ALIGN_LEFT);
+        y += h + 8;
         
-        poly_degree = new Fl_Input(10, y, 150, h, "Степень m:");
+        poly_degree = new Fl_Input(30 + label_width + 10, y, 200, h, "Степень m:");
         poly_degree->labelsize(12);
-        y += h + 5;
+        poly_degree->align(FL_ALIGN_LEFT);
+        y += h + 8;
         
-        poly_coeffs = new Fl_Input(10, y, 350, h, "Коэффициенты (a0 a1 ... am):");
+        poly_coeffs = new Fl_Input(30 + label_width + 10, y, 400, h, "Коэффициенты (a0 a1 ... am):");
         poly_coeffs->labelsize(12);
+        poly_coeffs->align(FL_ALIGN_LEFT);
         
-        poly_button = new Fl_Button(370, y, 100, h, "Параллельно");
+        poly_button = new Fl_Button(30 + label_width + 10 + 410, y, 110, h, "Параллельно");
         poly_button->callback(poly_button_cb, this);
         
-        poly_seq_button = new Fl_Button(480, y, 100, h, "Последовательно");
+        poly_seq_button = new Fl_Button(30 + label_width + 10 + 530, y, 120, h, "Последовательно");
         poly_seq_button->callback(poly_seq_button_cb, this);
-        y += h + 5;
+        y += h + 10;
         
-        // Линейная форма
         y += spacing;
-        Fl_Box* linear_label = new Fl_Box(10, y, 300, h, "4. Вычислить линейную форму");
+        Fl_Box* linear_label = new Fl_Box(30, y, label_width, h, "4. Линейная форма F(X₁...Xₚ)");
         linear_label->align(FL_ALIGN_LEFT | FL_ALIGN_INSIDE);
-        y += h;
+        y += h + 4;
         
-        linear_names = new Fl_Input(10, y, 350, h, "Имена матриц (через пробел):");
+        linear_names = new Fl_Input(30 + label_width + 10, y, 400, h, "Имена матриц (через пробел):");
         linear_names->labelsize(12);
-        y += h + 5;
+        linear_names->align(FL_ALIGN_LEFT);
+        y += h + 8;
         
-        linear_coeffs = new Fl_Input(10, y, 350, h, "Коэффициенты (через пробел):");
+        linear_coeffs = new Fl_Input(30 + label_width + 10, y, 400, h, "Коэффициенты (через пробел):");
         linear_coeffs->labelsize(12);
+        linear_coeffs->align(FL_ALIGN_LEFT);
         
-        linear_button = new Fl_Button(370, y, 100, h, "Вычислить");
+        linear_button = new Fl_Button(30 + label_width + 10 + 410, y, 110, h, "Вычислить");
         linear_button->callback(linear_button_cb, this);
-        y += h + 5;
+        y += h + 10;
         
-        // Вывод результатов
         y += spacing;
-        Fl_Box* output_label = new Fl_Box(10, y, 200, h, "Результаты:");
+        Fl_Box* output_label = new Fl_Box(30, y, label_width, h, "Результаты:");
         output_label->align(FL_ALIGN_LEFT | FL_ALIGN_INSIDE);
-        y += h;
+        y += h + 4;
         
         output_buffer = new Fl_Text_Buffer();
-        output_display = new Fl_Text_Display(10, y, 780, 200);
+        output_display = new Fl_Text_Display(30, y, 820, 140);
         output_display->buffer(output_buffer);
         output_display->wrap_mode(Fl_Text_Display::WRAP_AT_BOUNDS, 0);
+        output_display->textsize(11);
         
         window->end();
         window->resizable(window);
         
         update_matrix_list();
-        add_output("Готов к работе");
     }
     
     void show() {

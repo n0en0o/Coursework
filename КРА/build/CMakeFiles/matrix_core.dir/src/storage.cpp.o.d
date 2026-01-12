@@ -1,7 +1,7 @@
 CMakeFiles/matrix_core.dir/src/storage.cpp.o: \
-  /Users/ulyana/Desktop/КРА/src/storage.cpp \
-  /Users/ulyana/Desktop/КРА/include/storage.hpp \
-  /Users/ulyana/Desktop/КРА/include/matrix.hpp \
+  /Users/ulyana/Desktop/Coursework/КРА/src/storage.cpp \
+  /Users/ulyana/Desktop/Coursework/КРА/include/storage.hpp \
+  /Users/ulyana/Desktop/Coursework/КРА/include/matrix.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cstddef \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__assert \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__assertion_handler \
@@ -930,7 +930,7 @@ CMakeFiles/matrix_core.dir/src/storage.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/pointer_to_binary_function.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/pointer_to_unary_function.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__functional/unary_negate.h \
-  /Users/ulyana/Desktop/КРА/include/logger.hpp \
+  /Users/ulyana/Desktop/Coursework/КРА/include/logger.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/chrono \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__chrono/calendar.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__chrono/convert_to_tm.h \

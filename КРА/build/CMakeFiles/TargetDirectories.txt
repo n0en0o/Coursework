@@ -1,6 +1,6 @@
-/Users/ulyana/Desktop/КРА/build/CMakeFiles/matrix_core.dir
-/Users/ulyana/Desktop/КРА/build/CMakeFiles/matrix_app.dir
-/Users/ulyana/Desktop/КРА/build/CMakeFiles/matrix_gui.dir
-/Users/ulyana/Desktop/КРА/build/CMakeFiles/matrix_tests.dir
-/Users/ulyana/Desktop/КРА/build/CMakeFiles/edit_cache.dir
-/Users/ulyana/Desktop/КРА/build/CMakeFiles/rebuild_cache.dir
+/Users/ulyana/Desktop/Coursework/КРА/build/CMakeFiles/matrix_core.dir
+/Users/ulyana/Desktop/Coursework/КРА/build/CMakeFiles/matrix_app.dir
+/Users/ulyana/Desktop/Coursework/КРА/build/CMakeFiles/matrix_gui.dir
+/Users/ulyana/Desktop/Coursework/КРА/build/CMakeFiles/matrix_tests.dir
+/Users/ulyana/Desktop/Coursework/КРА/build/CMakeFiles/edit_cache.dir
+/Users/ulyana/Desktop/Coursework/КРА/build/CMakeFiles/rebuild_cache.dir

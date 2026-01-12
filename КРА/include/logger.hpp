@@ -1,5 +1,4 @@
 #pragma once
-
 #include <chrono>
 #include <fstream>
 #include <mutex>
@@ -12,7 +11,6 @@ enum class LogLevel {
     Debug
 };
 
-// Потокобезопасный простой логгер.
 class Logger {
 public:
     static Logger& instance();
@@ -32,7 +30,6 @@ private:
     static const char* level_to_string(LogLevel level);
 };
 
-// Удобные вспомогательные функции.
 inline void log_info(const std::string& msg) { Logger::instance().log(LogLevel::Info, msg); }
 inline void log_warn(const std::string& msg) { Logger::instance().log(LogLevel::Warning, msg); }
 inline void log_error(const std::string& msg) { Logger::instance().log(LogLevel::Error, msg); }

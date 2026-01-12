@@ -1,7 +1,7 @@
 CMakeFiles/matrix_tests.dir/tests/test_main.cpp.o: \
-  /Users/ulyana/Desktop/КРА/tests/test_main.cpp \
-  /Users/ulyana/Desktop/КРА/include/linear_form.hpp \
-  /Users/ulyana/Desktop/КРА/include/matrix.hpp \
+  /Users/ulyana/Desktop/Coursework/КРА/tests/test_main.cpp \
+  /Users/ulyana/Desktop/Coursework/КРА/include/linear_form.hpp \
+  /Users/ulyana/Desktop/Coursework/КРА/include/matrix.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cstddef \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__assert \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__assertion_handler \
@@ -903,7 +903,7 @@ CMakeFiles/matrix_tests.dir/tests/test_main.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cstdarg \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/temp_value.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__split_buffer \
-  /Users/ulyana/Desktop/КРА/include/polynomial.hpp \
+  /Users/ulyana/Desktop/Coursework/КРА/include/polynomial.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/iostream \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/istream \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/ostream \

@@ -31,7 +31,6 @@ bool test_polynomial() {
     a.at(1, 0) = 0.0;
     a.at(1, 1) = 2.0;
 
-    // P(A) = A^2 => a0=0, a1=0, a2=1
     MatrixPolynomial poly({0.0, 0.0, 1.0});
     Matrix p = poly.evaluate(a);
 
@@ -46,7 +45,6 @@ bool test_linear_form() {
     std::vector<double> coeffs = {1.0, -0.5};
 
     Matrix r = linear_form(mats, coeffs);
-    // r = 1*x1 - 0.5*x2 = 1*1 - 0.5*2 = 0
     for (double v : r.data()) {
         if (!approx_equal(v, 0.0)) {
             return false;

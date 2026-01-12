@@ -1,6 +1,6 @@
 CMakeFiles/matrix_core.dir/src/logger.cpp.o: \
-  /Users/ulyana/Desktop/КРА/src/logger.cpp \
-  /Users/ulyana/Desktop/КРА/include/logger.hpp \
+  /Users/ulyana/Desktop/Coursework/КРА/src/logger.cpp \
+  /Users/ulyana/Desktop/Coursework/КРА/include/logger.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/chrono \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__assert \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__assertion_handler \

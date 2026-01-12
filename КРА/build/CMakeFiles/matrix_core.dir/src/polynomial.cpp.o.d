@@ -1,7 +1,7 @@
 CMakeFiles/matrix_core.dir/src/polynomial.cpp.o: \
-  /Users/ulyana/Desktop/КРА/src/polynomial.cpp \
-  /Users/ulyana/Desktop/КРА/include/polynomial.hpp \
-  /Users/ulyana/Desktop/КРА/include/matrix.hpp \
+  /Users/ulyana/Desktop/Coursework/КРА/src/polynomial.cpp \
+  /Users/ulyana/Desktop/Coursework/КРА/include/polynomial.hpp \
+  /Users/ulyana/Desktop/Coursework/КРА/include/matrix.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cstddef \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__assert \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__assertion_handler \
@@ -903,7 +903,7 @@ CMakeFiles/matrix_core.dir/src/polynomial.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cstdarg \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/temp_value.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__split_buffer \
-  /Users/ulyana/Desktop/КРА/include/scheduler.hpp \
+  /Users/ulyana/Desktop/Coursework/КРА/include/scheduler.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/condition_variable \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__stop_token/stop_callback.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__stop_token/intrusive_shared_ptr.h \

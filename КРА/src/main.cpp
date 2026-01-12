@@ -2,7 +2,6 @@
 #include "logger.hpp"
 #include "polynomial.hpp"
 #include "storage.hpp"
-
 #include <chrono>
 #include <iostream>
 
@@ -195,7 +194,7 @@ void handle_polynomial_sequential(MatrixStorage& storage) {
     }
 }
 
-} // namespace
+}
 
 int main() {
     Logger::instance().set_log_file("matrix_app.log");

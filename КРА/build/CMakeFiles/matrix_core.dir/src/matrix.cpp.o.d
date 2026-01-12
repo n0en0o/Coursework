@@ -1,6 +1,6 @@
 CMakeFiles/matrix_core.dir/src/matrix.cpp.o: \
-  /Users/ulyana/Desktop/КРА/src/matrix.cpp \
-  /Users/ulyana/Desktop/КРА/include/matrix.hpp \
+  /Users/ulyana/Desktop/Coursework/КРА/src/matrix.cpp \
+  /Users/ulyana/Desktop/Coursework/КРА/include/matrix.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cstddef \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__assert \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__assertion_handler \

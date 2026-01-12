@@ -8,11 +8,11 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/Users/ulyana/Desktop/КРА/src/logger.cpp" "CMakeFiles/matrix_core.dir/src/logger.cpp.o" "gcc" "CMakeFiles/matrix_core.dir/src/logger.cpp.o.d"
-  "/Users/ulyana/Desktop/КРА/src/matrix.cpp" "CMakeFiles/matrix_core.dir/src/matrix.cpp.o" "gcc" "CMakeFiles/matrix_core.dir/src/matrix.cpp.o.d"
-  "/Users/ulyana/Desktop/КРА/src/polynomial.cpp" "CMakeFiles/matrix_core.dir/src/polynomial.cpp.o" "gcc" "CMakeFiles/matrix_core.dir/src/polynomial.cpp.o.d"
-  "/Users/ulyana/Desktop/КРА/src/scheduler.cpp" "CMakeFiles/matrix_core.dir/src/scheduler.cpp.o" "gcc" "CMakeFiles/matrix_core.dir/src/scheduler.cpp.o.d"
-  "/Users/ulyana/Desktop/КРА/src/storage.cpp" "CMakeFiles/matrix_core.dir/src/storage.cpp.o" "gcc" "CMakeFiles/matrix_core.dir/src/storage.cpp.o.d"
+  "/Users/ulyana/Desktop/Coursework/КРА/src/logger.cpp" "CMakeFiles/matrix_core.dir/src/logger.cpp.o" "gcc" "CMakeFiles/matrix_core.dir/src/logger.cpp.o.d"
+  "/Users/ulyana/Desktop/Coursework/КРА/src/matrix.cpp" "CMakeFiles/matrix_core.dir/src/matrix.cpp.o" "gcc" "CMakeFiles/matrix_core.dir/src/matrix.cpp.o.d"
+  "/Users/ulyana/Desktop/Coursework/КРА/src/polynomial.cpp" "CMakeFiles/matrix_core.dir/src/polynomial.cpp.o" "gcc" "CMakeFiles/matrix_core.dir/src/polynomial.cpp.o.d"
+  "/Users/ulyana/Desktop/Coursework/КРА/src/scheduler.cpp" "CMakeFiles/matrix_core.dir/src/scheduler.cpp.o" "gcc" "CMakeFiles/matrix_core.dir/src/scheduler.cpp.o.d"
+  "/Users/ulyana/Desktop/Coursework/КРА/src/storage.cpp" "CMakeFiles/matrix_core.dir/src/storage.cpp.o" "gcc" "CMakeFiles/matrix_core.dir/src/storage.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

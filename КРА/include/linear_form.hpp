@@ -1,11 +1,7 @@
 #pragma once
-
 #include "matrix.hpp"
-
 #include <stdexcept>
 #include <vector>
-
-// Линейная форма F(X_1, ..., X_p) = sum a_i X_i.
 
 inline Matrix linear_form(const std::vector<Matrix>& matrices, const std::vector<double>& coeffs) {
     if (matrices.empty()) {

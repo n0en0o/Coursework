@@ -1,7 +1,7 @@
 CMakeFiles/matrix_app.dir/src/main.cpp.o: \
-  /Users/ulyana/Desktop/КРА/src/main.cpp \
-  /Users/ulyana/Desktop/КРА/include/linear_form.hpp \
-  /Users/ulyana/Desktop/КРА/include/matrix.hpp \
+  /Users/ulyana/Desktop/Coursework/КРА/src/main.cpp \
+  /Users/ulyana/Desktop/Coursework/КРА/include/linear_form.hpp \
+  /Users/ulyana/Desktop/Coursework/КРА/include/matrix.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cstddef \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__assert \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__assertion_handler \
@@ -903,7 +903,7 @@ CMakeFiles/matrix_app.dir/src/main.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/cstdarg \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__memory/temp_value.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__split_buffer \
-  /Users/ulyana/Desktop/КРА/include/logger.hpp \
+  /Users/ulyana/Desktop/Coursework/КРА/include/logger.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/chrono \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__chrono/calendar.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__chrono/convert_to_tm.h \
@@ -993,8 +993,8 @@ CMakeFiles/matrix_app.dir/src/main.cpp.o: \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__filesystem/path_iterator.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__filesystem/recursive_directory_iterator.h \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__filesystem/u8path.h \
-  /Users/ulyana/Desktop/КРА/include/polynomial.hpp \
-  /Users/ulyana/Desktop/КРА/include/storage.hpp \
+  /Users/ulyana/Desktop/Coursework/КРА/include/polynomial.hpp \
+  /Users/ulyana/Desktop/Coursework/КРА/include/storage.hpp \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/map \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__tree \
   /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/iostream

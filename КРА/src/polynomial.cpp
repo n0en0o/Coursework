@@ -1,11 +1,10 @@
 #include "polynomial.hpp"
 #include "scheduler.hpp"
 #include "matrix.hpp"
-
 #include <algorithm>
 #include <stdexcept>
 
-// Вспомогательное параллельное умножение: каждая задача считает блок строк.
+
 static Matrix multiply_parallel(const Matrix& a, const Matrix& b, std::size_t block_rows, std::size_t num_threads) {
     if (a.cols() != b.rows()) {
         throw std::invalid_argument("multiply_parallel: inner dimension mismatch");
@@ -29,6 +28,7 @@ static Matrix multiply_parallel(const Matrix& a, const Matrix& b, std::size_t bl
     TaskScheduler scheduler(num_threads);
 
     std::vector<std::future<void>> futures;
+    
     for (std::size_t i0 = 0; i0 < n; i0 += block_rows) {
         const std::size_t i_start = i0;
         const std::size_t i_end = std::min(i0 + block_rows, n);
@@ -62,7 +62,6 @@ Matrix MatrixPolynomial::evaluate(const Matrix& A, std::size_t block_rows, std::
     const std::size_t n = A.rows();
     Matrix result(n, n, 0.0);
 
-    // a0 * E
     if (!coeffs_.empty()) {
         Matrix E = Matrix::identity(n);
         for (std::size_t i = 0; i < n; ++i) {
@@ -73,7 +72,7 @@ Matrix MatrixPolynomial::evaluate(const Matrix& A, std::size_t block_rows, std::
         result = add(result, E);
     }
 
-    Matrix power = A; // A^1
+    Matrix power = A;
     for (std::size_t k = 1; k < coeffs_.size(); ++k) {
         const double ak = coeffs_[k];
         if (k > 1) {
@@ -97,7 +96,6 @@ Matrix MatrixPolynomial::evaluate_sequential(const Matrix& A, std::size_t block_
     const std::size_t n = A.rows();
     Matrix result(n, n, 0.0);
 
-    // a0 * E
     if (!coeffs_.empty()) {
         Matrix E = Matrix::identity(n);
         for (std::size_t i = 0; i < n; ++i) {
@@ -108,11 +106,11 @@ Matrix MatrixPolynomial::evaluate_sequential(const Matrix& A, std::size_t block_
         result = add(result, E);
     }
 
-    Matrix power = A; // A^1
+    Matrix power = A;
     for (std::size_t k = 1; k < coeffs_.size(); ++k) {
         const double ak = coeffs_[k];
         if (k > 1) {
-            power = multiply(power, A, block_rows); // Последовательное умножение
+            power = multiply(power, A, block_rows); 
         }
         Matrix term = scalar_multiply(power, ak);
         result = add(result, term);
