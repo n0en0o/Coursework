@@ -283,7 +283,7 @@ private:
         auto list = storage.list();
         for (const auto& info : list) {
             std::ostringstream oss;
-            oss << info.name << " (" << info.rows << "x" << info.cols << ")";
+            oss << info.name << " (" << info.rows * 10 << "x" << info.cols * 10 << ")";
             if (!info.path.empty()) {
                 oss << " - " << info.path;
             }

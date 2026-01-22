@@ -10,7 +10,7 @@ public:
     explicit MatrixPolynomial(std::vector<double> coefficients)
         : coeffs_(std::move(coefficients)) {}
 
-    Matrix evaluate(const Matrix& A, std::size_t block_rows = 64, std::size_t num_threads = 0) const;
+    Matrix evaluate(const Matrix& A, std::size_t block_rows = 0, std::size_t num_threads = 0) const;
 
     Matrix evaluate_sequential(const Matrix& A, std::size_t block_rows = 64) const;
 
@@ -23,4 +23,3 @@ public:
 private:
     std::vector<double> coeffs_;
 };
-

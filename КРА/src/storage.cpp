@@ -31,26 +31,64 @@ Matrix MatrixStorage::load_from_file(const std::string& name, const std::string&
     if (data.empty()) {
         throw StorageError("Файл " + path + " пуст или не содержит данных");
     }
-    
-    const std::size_t rows = data.size();
-    const std::size_t cols = data[0].size();
-    
-    for (std::size_t i = 1; i < rows; ++i) {
-        if (data[i].size() != cols) {
-            throw StorageError("Несовместимые размеры строк в файле " + path + 
-                             " (строка 0: " + std::to_string(cols) + 
-                             " элементов, строка " + std::to_string(i) + 
-                             ": " + std::to_string(data[i].size()) + " элементов)");
+
+    bool has_header = false;
+    std::size_t rows = 0;
+    std::size_t cols = 0;
+
+    if (data[0].size() == 2) {
+        const double rows_val = data[0][0];
+        const double cols_val = data[0][1];
+        if (rows_val > 0 && cols_val > 0) {
+            const auto rows_candidate = static_cast<std::size_t>(rows_val);
+            const auto cols_candidate = static_cast<std::size_t>(cols_val);
+            const bool rows_int = rows_val == static_cast<double>(rows_candidate);
+            const bool cols_int = cols_val == static_cast<double>(cols_candidate);
+            if (rows_int && cols_int && data.size() == rows_candidate + 1) {
+                bool sizes_ok = true;
+                for (std::size_t i = 1; i < data.size(); ++i) {
+                    if (data[i].size() != cols_candidate) {
+                        sizes_ok = false;
+                        break;
+                    }
+                }
+                if (sizes_ok) {
+                    has_header = true;
+                    rows = rows_candidate;
+                    cols = cols_candidate;
+                }
+            }
         }
     }
-    
+
+    if (!has_header) {
+        rows = data.size();
+        cols = data[0].size();
+        for (std::size_t i = 1; i < rows; ++i) {
+            if (data[i].size() != cols) {
+                throw StorageError("Несовместимые размеры строк в файле " + path +
+                                 " (строка 0: " + std::to_string(cols) +
+                                 " элементов, строка " + std::to_string(i) +
+                                 ": " + std::to_string(data[i].size()) + " элементов)");
+            }
+        }
+    }
+
     Matrix m(rows, cols);
-    for (std::size_t r = 0; r < rows; ++r) {
-        for (std::size_t c = 0; c < cols; ++c) {
-            m.at(r, c) = data[r][c];
+    if (has_header) {
+        for (std::size_t r = 0; r < rows; ++r) {
+            for (std::size_t c = 0; c < cols; ++c) {
+                m.at(r, c) = data[r + 1][c];
+            }
+        }
+    } else {
+        for (std::size_t r = 0; r < rows; ++r) {
+            for (std::size_t c = 0; c < cols; ++c) {
+                m.at(r, c) = data[r][c];
+            }
         }
     }
-    
+
     register_matrix(name, m, path);
     log_info("Загружена матрица '" + name + "' (" + std::to_string(rows) + "x" + std::to_string(cols) + ") из файла " + path);
     return m;
@@ -102,4 +140,3 @@ void MatrixStorage::register_matrix(const std::string& name, const Matrix& m, co
 
     meta_[name] = info;
 }
-

@@ -42,7 +42,7 @@ void handle_list(const MatrixStorage& storage) {
     }
     std::cout << "Доступные матрицы:\n";
     for (const auto& info : list) {
-        std::cout << " - " << info.name << " (" << info.rows << "x" << info.cols << ") " << info.path << "\n";
+        std::cout << " - " << info.name << " (" << info.rows * 10 << "x" << info.cols * 10 << ") " << info.path << "\n";
     }
 }
 
@@ -235,4 +235,3 @@ int main() {
 
     return 0;
 }
-

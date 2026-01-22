@@ -2,6 +2,7 @@
 #include "matrix.hpp"
 #include "polynomial.hpp"
 
+#include <cmath>
 #include <iostream>
 
 bool approx_equal(double a, double b, double eps = 1e-9) {
@@ -78,4 +79,3 @@ int main() {
     std::cout << "Tests passed: " << passed << "/" << total << "\n";
     return passed == total ? 0 : 1;
 }
-
